@@ -1,6 +1,6 @@
 // @vitest-environment node
-import { isOpenAt } from "../lib/opening.ts";
-import { readMenu } from "./helpers.ts";
+import { isOpenAt } from "../../lib/opening.ts";
+import { readMenu } from "./../helpers.ts";
 
 const { vendor } = readMenu(); // Chez Maman Suzanne, 06:30–21:00
 

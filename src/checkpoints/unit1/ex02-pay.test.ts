@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { payClicked } from "../lab/pay.ts";
+import { payClicked } from "../../lab/pay.ts";
 
 test("the order of a click with an await inside", async () => {
   const lines: string[] = [];

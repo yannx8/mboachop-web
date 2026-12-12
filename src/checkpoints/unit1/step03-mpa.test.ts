@@ -1,6 +1,6 @@
 import { screen, within } from "@testing-library/dom";
-import { formatFcfa } from "../lib/money.ts";
-import { plain, readMenu, readProjectFile, showPage } from "./helpers.ts";
+import { formatFcfa } from "../../lib/money.ts";
+import { plain, readMenu, readProjectFile, showPage } from "../helpers.ts";
 
 const menu = readMenu();
 beforeEach(() => showPage(readProjectFile("public/menu.html")));

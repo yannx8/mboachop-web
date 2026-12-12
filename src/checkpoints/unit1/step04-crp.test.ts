@@ -1,5 +1,5 @@
-import { criticalPath, renderBlocking } from "../lib/crp.ts";
-import { readProjectFile, sizeOf } from "./helpers.ts";
+import { criticalPath, renderBlocking } from "../../lib/crp.ts";
+import { readProjectFile, sizeOf } from "../helpers.ts";
 
 // "/menu.css" is served from public/; "/index.html" from the project root.
 const file = (url: string) =>

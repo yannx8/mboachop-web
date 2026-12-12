@@ -1,5 +1,5 @@
-import { lastVendor, rememberVendor } from "../lib/last-vendor.ts";
-import { readMenu } from "./helpers.ts";
+import { lastVendor, rememberVendor } from "../../lib/last-vendor.ts";
+import { readMenu } from "../helpers.ts";
 
 const { vendor } = readMenu();
 beforeEach(() => localStorage.clear());

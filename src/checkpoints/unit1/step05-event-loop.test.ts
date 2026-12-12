@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { addToBasketClicked } from "../lab/event-loop.ts";
+import { addToBasketClicked } from "../../lab/event-loop.ts";
 
 test("sync code, then microtasks, then the next task", async () => {
   const lines: string[] = [];

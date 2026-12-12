@@ -1,7 +1,7 @@
 // @vitest-environment node
 import type { AddressInfo } from "node:net";
-import { menuServer } from "../server/menu-server.ts";
-import { readMenu } from "./helpers.ts";
+import { menuServer } from "../../server/menu-server.ts";
+import { readMenu } from "./../helpers.ts";
 
 const server = menuServer(readMenu());
 let origin = "";
